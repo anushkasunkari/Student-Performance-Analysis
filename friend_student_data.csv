@@ -1,0 +1,31 @@
+Student_ID,Student_Name,Gender,Department,Semester,Python_Marks,Java_Marks,DBMS_Marks,Statistics_Marks,Excel_Marks,Attendance_Percentage,Total_Marks,Percentage,Grade,Result
+STU0001,Ananya Iyer,Female,BSc Computer Science,6,31,83,74,58,57,94,303,60.6,F,Fail
+STU0002,Nikhil Naidu,Female,BCA-DS,6,80,82,79,84,64,60,389,77.8,B,Pass
+STU0003,Meera Rao,Male,BA,1,84,73,55,87,66,75,365,73.0,B,Pass
+STU0004,Sanjay Singh,Other,BSc Computer Science,6,90,87,46,73,37,89,333,66.6,C,Pass
+STU0005,Meera Sharma,Female,BCom,5,76,84,82,39,52,76,333,66.6,C,Pass
+STU0006,Varun Singh,Female,BCom,2,95,81,52,98,56,69,382,76.4,B,Pass
+STU0007,Kavya Iyer,Female,BCA-DS,5,60,34,77,61,50,65,282,56.4,F,Fail
+STU0008,Rahul Mishra,Female,BA,2,72,78,32,48,83,93,313,62.6,F,Fail
+STU0009,Nikhil Sharma,Male,BCom,4,43,76,73,35,88,64,315,63.0,C,Pass
+STU0010,Vikram Verma,Female,BCA,1,60,78,46,84,67,76,335,67.0,C,Pass
+STU0011,Ananya Joshi,Male,BSc Computer Science,4,58,75,74,60,89,81,356,71.2,B,Pass
+STU0012,Arjun Naidu,Female,BCA,3,31,67,85,48,70,56,301,60.2,F,Fail
+STU0013,Sravya Patel,Female,BSc Computer Science,4,100,89,27,42,87,57,345,69.0,F,Fail
+STU0014,Rahul Naidu,Male,BCA,2,34,67,63,84,100,85,348,69.6,F,Fail
+STU0015,Pooja Naidu,Female,BA,4,50,26,33,31,83,88,223,44.6,F,Fail
+STU0016,Priya Singh,Female,BCom,4,96,36,62,77,62,75,333,66.6,C,Pass
+STU0017,Arjun Agarwal,Male,BSc Computer Science,5,71,52,97,31,51,60,302,60.4,F,Fail
+STU0018,Sneha Iyer,Female,BCom,2,59,45,83,98,45,90,330,66.0,C,Pass
+STU0019,Sanjay Rao,Female,BA,4,31,32,58,93,34,75,248,49.6,F,Fail
+STU0020,Meera Iyer,Female,BCA,4,66,38,60,90,26,89,280,56.0,F,Fail
+STU0021,Isha Naidu,Female,BCA-DS,3,35,69,32,74,72,58,282,56.4,F,Fail
+STU0022,Priya Verma,Female,BCA,6,39,50,75,35,76,59,275,55.0,D,Pass
+STU0023,Sneha Sharma,Male,BSc Computer Science,3,100,69,58,51,71,82,349,69.8,C,Pass
+STU0024,Pooja Gupta,Male,BCA-DS,4,60,84,29,31,45,77,249,49.8,F,Fail
+STU0025,Vikram Gupta,Female,BCA,1,66,60,86,45,97,70,354,70.8,B,Pass
+STU0026,Arjun Verma,Female,BCom,5,52,87,25,93,66,61,323,64.6,F,Fail
+STU0027,Varun Joshi,Female,BCom,6,34,46,43,75,80,88,278,55.6,F,Fail
+STU0028,Vikram Singh,Male,BSc Computer Science,5,99,42,42,27,35,80,245,49.0,F,Fail
+STU0029,Aditya Gupta,Female,BA,6,98,49,40,97,73,68,357,71.4,B,Pass
+STU0030,Neha Agarwal,Male,BCA-DS,5,38,37,65,28,47,75,215,43.0,F,Fail
